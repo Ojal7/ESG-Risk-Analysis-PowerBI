@@ -50,12 +50,12 @@ ESG risk scores are categorized using the following industry-standard ranges:
 **KPI Cards**
 - Average Total ESG Risk Score  
 - Average Environmental, Social, and Governance Risk Scores  
-- Average Controversy Score  
 
 **Visuals**
 - Donut Chart: ESG Risk Level Distribution  
 - Bar Chart: Sector-wise Average ESG Risk  
-- Scatter Plot: ESG Risk Score vs Full-Time Employees  
+- Line and Stacked Column Chart: ESG Risk Score vs Full-Time Employees
+- Pie Chart: Average Risk score by Controversy Level
 
 ---
 
@@ -79,14 +79,6 @@ ESG risk scores are categorized using the following industry-standard ranges:
 
 ---
 
-## 🎨 Design Note
-The dashboard uses a sustainability-themed background image to align with ESG concepts (source credited below).
-
-**Background Asset:**  
-https://ibb.co/G1Fk8cP
-
----
-
 ## 📊 Dashboard Preview
 ![Dashboard](screenshots/Dashboard.png)
 
@@ -94,13 +86,6 @@ https://ibb.co/G1Fk8cP
 
 ## ⚠ Important Note
 This dashboard was created using **Power BI Web**, which does not provide a downloadable `.pbix` file. This repository documents the project using the dataset, dashboard visuals, and analysis description.
-
----
-
-## 🔍 Key Insights
-- Certain sectors consistently exhibit higher ESG risk exposure
-- Higher controversy levels are associated with increased ESG risk scores
-- Workforce size shows varying correlation with ESG risk across sectors
 
 ---
 
