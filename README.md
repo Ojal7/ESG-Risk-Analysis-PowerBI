@@ -80,7 +80,7 @@ ESG risk scores are categorized using the following industry-standard ranges:
 ---
 
 ## 📊 Dashboard Preview
-![Dashboard](screenshots/Dashboard.png)
+![Dashboard](screenshots/dashboard.png)
 
 ---
 
