@@ -81,7 +81,8 @@ ESG risk scores are categorized using the following industry-standard ranges:
 
 ## 📊 Dashboard Preview
 
-![ESG Risk Analysis Dashboard](screenshots/dashboard.png)
+![ESG Risk Analysis Dashboard](ESG-Risk-Analysis-PowerBI/screenshots/dashboard.png)
+
 
 ---
 
